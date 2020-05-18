@@ -1,4 +1,4 @@
-Welcome to the tfrecord_generator wiki! [ichbinblau](https://github.com/ichbinblau/tfrecord_generator.wiki.git)
+Welcome to the tfrecord_generator wiki! [coped from ichbinblau](https://github.com/ichbinblau/tfrecord_generator.wiki.git)
 
 ## Download Tensorflow Model
 
