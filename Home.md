@@ -20,7 +20,7 @@ Welcome to the tfrecord_generator wiki! [coped from ichbinblau](https://github.c
     `mkdir -p object_detection/ssd_model`
  - Create a folder for the pre-trained model    
 	 `mkdir -p object_detection/ssd_model/ssd_mobilenet`    
-	 `tar xzvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz -c object_detection/ssd_model/ssd_mobilenet`
+	 `tar xzvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz -C object_detection/ssd_model/ssd_mobilenet`
  -  Copy the training dataset to the folder. We suppose the record files are located in the `models/research` directory    
 	 `cp test_train.record test_val.record object_detection/ssd_model`
 - Copy the sample configuration files to `ssd_model`    
