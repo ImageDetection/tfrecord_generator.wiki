@@ -140,7 +140,12 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
 - Finally, click Cell->Run All to trigger the test. It takes a few minutes if there are too many test images. The target objects will be circled by a bounding box in the output.
 
 ## Errors
-[See Home Errors](https://github.com/ImageDetection/tfrecord_generator/wiki/Original-Inspiration#errors)
+ - I0524 12:01:04.008953 140609880323904 learning.py:785] Finished training! Saving model to disk.
+/home/dominique/anaconda3/envs/karat/lib/python3.7/site-packages/tensorflow_core/python/summary/writer/writer.py:386: UserWarning: Attempting to use a closed FileWriter. The operation will be a noop unless the FileWriter is explicitly reopened.
+  warnings.warn("Attempting to use a closed FileWriter. "
+    `Not got Solution`
+
+ - [See Home Errors](https://github.com/ImageDetection/tfrecord_generator/wiki/Original-Inspiration#errors)
 
 ## Reference
 1. http://wossoneri.github.io/2017/12/12/[Tensorflow]Train-model-with-SSD-MobileNet/
