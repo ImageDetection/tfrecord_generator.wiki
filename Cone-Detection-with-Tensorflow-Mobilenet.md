@@ -140,7 +140,7 @@ pip install ...requirements.txt (to be copied from RLAB PC)
 - Finally, click Cell->Run All to trigger the test. It takes a few minutes if there are too many test images. The target objects will be circled by a bounding box in the output.
 
 ## Errors
-[See Home Errors](https://github.com/ImageDetection/tfrecord_generator/wiki/Original-Inspiration)
+[See Home Errors](https://github.com/ImageDetection/tfrecord_generator/wiki/Original-Inspiration#errors)
 
 ## Reference
 1. http://wossoneri.github.io/2017/12/12/[Tensorflow]Train-model-with-SSD-MobileNet/
