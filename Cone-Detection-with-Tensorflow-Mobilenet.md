@@ -78,7 +78,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
 
 ## Train models
 
- - Create a script in `object_detection/ssd_model` named train.sh
+ - Create a script in `object_detection/ssd_model` named train.sh and allow it to run: chmod +x train.sh
 
         #!/bin/bash
 
@@ -114,7 +114,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
     	 tensorboard --logdir .
 
 ## Test
-- Export the model. When it reaches the training steps, the process exits. Then we could export the model. Create a script called export.sh in `object_detection/ssd_model`. Replace 60000 with the actual step you set in the config file.
+- Export the model. When it reaches the training steps, the process exits. Then we could export the model. Create a script called export.sh in `object_detection/ssd_model` and allow it to run: chmod +x export.sh. Replace 60000 with the actual step you set in the config file.
 
         #!/bin/bash
 
