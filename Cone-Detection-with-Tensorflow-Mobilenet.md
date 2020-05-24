@@ -91,7 +91,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
     	    --train_dir=train_logs 2>&1 | tee logs/train_$now.txt &
 
  - Start the training by running    
-    `cd object_detection/VOC2012/ssd_mobilenet/ && ./train.sh`
+    `cd object_detection/ssd_model/ && ./train.sh`
  - In the meantime, you can start the evaluation process. Create a script in `object_detection/ssd_model` named eval.sh
 
         #!/bin/bash
