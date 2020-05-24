@@ -1,4 +1,4 @@
-Welcome to the tfrecord_generator wiki! 
+Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki! 
 ## Install Virtual Environment(venv)
 * create venv
 conda create -n karatenv python=3.7
