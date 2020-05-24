@@ -124,6 +124,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
     	    --pipeline_config_path ssd_mobilenet_v1_pets.config \
     	    --trained_checkpoint_prefix train_logs/model.ckpt-60000 \
     	    --output_directory model/
+    And run it: `cd object_detection/ssd_model/ && ./export.sh`
 - Test the model
 	- Run object_detection_tutorial.ipynb in `object_detection/`.
 	- Put some test images in the `object_detection/test_images` directory. Change the number of classes `NUM_CLASSES = 3`.  
