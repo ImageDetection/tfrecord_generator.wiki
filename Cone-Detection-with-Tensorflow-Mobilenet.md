@@ -1,7 +1,7 @@
 Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki! 
 ## Install Virtual Environment(venv)
 - create venv
-    `conda create -n karatenv python=3.7`
+    `conda create -n karatenv python=3.7` &nbsp;
 - activate create venv
     `sourse activate karatenv`
 
