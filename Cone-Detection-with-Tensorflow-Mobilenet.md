@@ -6,9 +6,9 @@ conda create -n karatenv python=3.7
 sourse activate karatenv
 
 ## Install Dependencies in venv for Tensorflow Model
-* install required libs
+- install required libs
     `pip install ...requirements.txt (to be copied from RLAB PC)`
-* other settings
+- other settings
     `(to be copied from RLAB PC)`
 
 ## Download Tensorflow Model
