@@ -140,15 +140,7 @@ pip install ...requirements.txt (to be copied from RLAB PC)
 - Finally, click Cell->Run All to trigger the test. It takes a few minutes if there are too many test images. The target objects will be circled by a bounding box in the output.
 
 ## Errors
-- I got an error `TypeError: __init__() got an unexpected keyword argument 'dct_method'` in file `data_decoders/tf_example_decoder.py` when I was trying to run the training.  I googled a bit and found that it is due to the version mismatch. It is an known [issue](https://github.com/tensorflow/models/issues/3476) in tensorflowModel. One workaround is to comment the dct_method parameter in line 110:
-
-      #dct_method=dct_method),
- - The font size of the bounding box looks extremely small in Ubuntu 16.04 because the windows font `arial.ttf` has not been installed. 	Then we install the font and point the code to the font path.
-
-	    echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | debconf-set-selections
-	    apt-get install -y ttf-mscorefonts-installer debconf-utils apt-transport-https
-	    fc-cache  # flush the change
-	    sed -i "s#'arial.ttf', 24#'/usr/share/fonts/truetype/msttcorefonts/arial.ttf', 24#g" object_detection/utils/visualization_utils.py
+[See Home Errors](https://github.com/ImageDetection/tfrecord_generator/wiki/Cone-Detection-with-Tensorflow-Mobilenet/)
 
 ## Reference
 1. http://wossoneri.github.io/2017/12/12/[Tensorflow]Train-model-with-SSD-MobileNet/
