@@ -42,7 +42,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
 - Update the configuration files    
 	The `way_label_map.pbtxt` file registers all the object classes[same as class_text_to_int(row_label)](generate_tfrecord.py).  Remove the unnecessary classes and add the classes you are going to train. eg.
 
-	`item {
+    	item {
     	  id: 1
     	  name: 'blue'
     	}
@@ -50,7 +50,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
     	item {
     	  id: 2
     	  name: 'yellow'
-    	}`
+    	}
 	After that, open the `ssd_mobilenet_v1_pets.config` file.
 	- Change the `num_classes` to the number of the class you actually have.
 	eg. `num_classes: 2` in our case
