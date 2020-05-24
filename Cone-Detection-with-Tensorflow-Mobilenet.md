@@ -143,7 +143,7 @@ Welcome to the "Cone Detection with Tensorflow Mobilenet" wiki!
  - I0524 12:01:04.008953 140609880323904 learning.py:785] Finished training! Saving model to disk.
 /home/dominique/anaconda3/envs/karat/lib/python3.7/site-packages/tensorflow_core/python/summary/writer/writer.py:386: UserWarning: Attempting to use a closed FileWriter. The operation will be a noop unless the FileWriter is explicitly reopened.
   warnings.warn("Attempting to use a closed FileWriter. "
-    `Not got Solution`
+    `Not got Solution :: Luckly it is only WARNING`
 
  - [See Home Errors](https://github.com/ImageDetection/tfrecord_generator/wiki/Original-Inspiration#errors)
 
